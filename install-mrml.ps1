@@ -1,14 +1,3 @@
-<#
-  mrml - MudRunner Mod Loader installer (Windows)
-
-  Install / update:   iex (irm 'https://runny.sh/r/<ID>')
-  Uninstall:          & ([scriptblock]::Create((irm 'https://runny.sh/r/<ID>'))) -Uninstall
-
-  What it does: compiles mrml.exe with the C# compiler built into Windows (.NET Framework 4),
-  installs it to %LOCALAPPDATA%\Programs\mrml and adds that folder to your *user* PATH.
-  No admin rights. It does NOT touch the game - run 'mrml patch' / 'mrml enable' yourself.
-  The embedded payload is the plain-text MudRunnerModLoader.ps1 + mrml.cs launcher (base64).
-#>
 param([switch]$Uninstall)
 & {
 param([switch]$Uninstall)
